@@ -1,0 +1,12 @@
+{
+  "pages": {},
+  "app": {
+    "[project]/Desktop/app/k-mem/K-Mem/frontend/app/profile/theme/page": [
+      "static/media/623b6ab0177a3502-s.p.132f3ff8.woff2",
+      "static/media/797e433ab948586e-s.p.dbea232f.woff2",
+      "static/media/5cf8828ea9d4dda3-s.p.e51369d5.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pagesUsingSizeAdjust": false
+}

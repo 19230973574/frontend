@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/reminders/layout,_N_T_/reminders/new/layout,_N_T_/reminders/new/page,_N_T_/reminders/new"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/reminders/new/__PAGE__",
+    "/reminders/new",
+    "/reminders",
+    "/_index",
+    "/_head"
+  ]
+}

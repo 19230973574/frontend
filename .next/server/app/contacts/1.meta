@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/contacts/layout,_N_T_/contacts/[id]/layout,_N_T_/contacts/[id]/page,_N_T_/contacts/1"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/contacts/$d$id/__PAGE__",
+    "/contacts/$d$id",
+    "/contacts",
+    "/_index",
+    "/_head"
+  ]
+}

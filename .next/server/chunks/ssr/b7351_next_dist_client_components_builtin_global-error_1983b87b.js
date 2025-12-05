@@ -1,0 +1,3 @@
+module.exports=[9247,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(74859);a.n(d("[project]/Desktop/app/k-mem/K-Mem/frontend/node_modules/next/dist/client/components/builtin/global-error.js <module evaluation>"))},99356,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(74859);a.n(d("[project]/Desktop/app/k-mem/K-Mem/frontend/node_modules/next/dist/client/components/builtin/global-error.js"))},63625,a=>{"use strict";a.i(9247);var b=a.i(99356);a.n(b)}];
+
+//# sourceMappingURL=b7351_next_dist_client_components_builtin_global-error_1983b87b.js.map

@@ -1,0 +1,1568 @@
+[00:00:00.792] Server  LOG      ✓ Ready in 576ms
+[00:17:21.798] Server  WARN     ⚠ Cross origin request detected from 192.168.31.137 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+[00:18:52.188] Server  LOG      ✓ Compiled in 137ms
+[00:18:52.551] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx:357:45
+Parsing ecmascript source code failed
+  355 |   const today = new Date()
+  356 |   today.setHours(0, 0, 0, 0)
+> 357 |   const overdueTasks = useMemo(() => /*...*/, [tasks, today])
+      |                                             ^
+  358 |   const todayTasks = useMemo(() => /*...*/, [tasks, today])
+  359 |   const todayAppointments = useMemo(() => todayTasks.filter((t) => t.type === "appointment"), [todayTasks])
+  360 |   const needServiceClients = useMemo(() => /*...*/, [])
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+[00:18:52.551] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx:357:45
+Parsing ecmascript source code failed
+  355 |   const today = new Date()
+  356 |   today.setHours(0, 0, 0, 0)
+> 357 |   const overdueTasks = useMemo(() => /*...*/, [tasks, today])
+      |                                             ^
+  358 |   const todayTasks = useMemo(() => /*...*/, [tasks, today])
+  359 |   const todayAppointments = useMemo(() => todayTasks.filter((t) => t.type === "appointment"), [todayTasks])
+  360 |   const needServiceClients = useMemo(() => /*...*/, [])
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+[00:18:52.551] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx:357:45
+Parsing ecmascript source code failed
+  355 |   const today = new Date()
+  356 |   today.setHours(0, 0, 0, 0)
+> 357 |   const overdueTasks = useMemo(() => /*...*/, [tasks, today])
+      |                                             ^
+  358 |   const todayTasks = useMemo(() => /*...*/, [tasks, today])
+  359 |   const todayAppointments = useMemo(() => todayTasks.filter((t) => t.type === "appointment"), [todayTasks])
+  360 |   const needServiceClients = useMemo(() => /*...*/, [])
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+[00:18:53.551] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx:357:45
+Parsing ecmascript source code failed
+  355 |   const today = new Date()
+  356 |   today.setHours(0, 0, 0, 0)
+> 357 |   const overdueTasks = useMemo(() => /*...*/, [tasks, today])
+      |                                             ^
+  358 |   const todayTasks = useMemo(() => /*...*/, [tasks, today])
+  359 |   const todayAppointments = useMemo(() => todayTasks.filter((t) => t.type === "appointment"), [todayTasks])
+  360 |   const needServiceClients = useMemo(() => /*...*/, [])
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+[00:20:00.549] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx:357:45
+Parsing ecmascript source code failed
+  355 |   const today = new Date()
+  356 |   today.setHours(0, 0, 0, 0)
+> 357 |   const overdueTasks = useMemo(() => /*...*/, [tasks, today])
+      |                                             ^
+  358 |   const todayTasks = useMemo(() => /*...*/, [tasks, today])
+  359 |   const todayAppointments = useMemo(() => todayTasks.filter((t) => t.type === "appointment"), [todayTasks])
+  360 |   const needServiceClients = useMemo(() => /*...*/, [])
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+[00:20:07.849] Server  LOG      ✓ Compiled in 73ms
+[00:20:08.549] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx:357:45
+Parsing ecmascript source code failed
+  355 |   const today = new Date()
+  356 |   today.setHours(0, 0, 0, 0)
+> 357 |   const overdueTasks = useMemo(() => /*...*/, [tasks, today])
+      |                                             ^
+  358 |   const todayTasks = useMemo(() => /*...*/, [tasks, today])
+  359 |   const todayAppointments = useMemo(() => todayTasks.filter((t) => t.type === "appointment"), [todayTasks])
+  360 |   const needServiceClients = useMemo(() => /*...*/, [])
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+[00:20:08.549] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx:357:45
+Parsing ecmascript source code failed
+  355 |   const today = new Date()
+  356 |   today.setHours(0, 0, 0, 0)
+> 357 |   const overdueTasks = useMemo(() => /*...*/, [tasks, today])
+      |                                             ^
+  358 |   const todayTasks = useMemo(() => /*...*/, [tasks, today])
+  359 |   const todayAppointments = useMemo(() => todayTasks.filter((t) => t.type === "appointment"), [todayTasks])
+  360 |   const needServiceClients = useMemo(() => /*...*/, [])
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+[00:20:08.549] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx:357:45
+Parsing ecmascript source code failed
+  355 |   const today = new Date()
+  356 |   today.setHours(0, 0, 0, 0)
+> 357 |   const overdueTasks = useMemo(() => /*...*/, [tasks, today])
+      |                                             ^
+  358 |   const todayTasks = useMemo(() => /*...*/, [tasks, today])
+  359 |   const todayAppointments = useMemo(() => todayTasks.filter((t) => t.type === "appointment"), [todayTasks])
+  360 |   const needServiceClients = useMemo(() => /*...*/, [])
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+[00:20:08.549] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx:357:45
+Parsing ecmascript source code failed
+  355 |   const today = new Date()
+  356 |   today.setHours(0, 0, 0, 0)
+> 357 |   const overdueTasks = useMemo(() => /*...*/, [tasks, today])
+      |                                             ^
+  358 |   const todayTasks = useMemo(() => /*...*/, [tasks, today])
+  359 |   const todayAppointments = useMemo(() => todayTasks.filter((t) => t.type === "appointment"), [todayTasks])
+  360 |   const needServiceClients = useMemo(() => /*...*/, [])
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+[00:20:20.549] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx:357:45
+Parsing ecmascript source code failed
+  355 |   const today = new Date()
+  356 |   today.setHours(0, 0, 0, 0)
+> 357 |   const overdueTasks = useMemo(() => /*...*/, [tasks, today])
+      |                                             ^
+  358 |   const todayTasks = useMemo(() => /*...*/, [tasks, today])
+  359 |   const todayAppointments = useMemo(() => todayTasks.filter((t) => t.type === "appointment"), [todayTasks])
+  360 |   const needServiceClients = useMemo(() => /*...*/, [])
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+[00:20:28.708] Server  LOG      ✓ Compiled in 67ms
+[00:20:30.548] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx:357:45
+Parsing ecmascript source code failed
+  355 |   const today = new Date()
+  356 |   today.setHours(0, 0, 0, 0)
+> 357 |   const overdueTasks = useMemo(() => /*...*/, [tasks, today])
+      |                                             ^
+  358 |   const todayTasks = useMemo(() => /*...*/, [tasks, today])
+  359 |   const todayAppointments = useMemo(() => todayTasks.filter((t) => t.type === "appointment"), [todayTasks])
+  360 |   const needServiceClients = useMemo(() => /*...*/, [])
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+[00:20:30.548] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx:357:45
+Parsing ecmascript source code failed
+  355 |   const today = new Date()
+  356 |   today.setHours(0, 0, 0, 0)
+> 357 |   const overdueTasks = useMemo(() => /*...*/, [tasks, today])
+      |                                             ^
+  358 |   const todayTasks = useMemo(() => /*...*/, [tasks, today])
+  359 |   const todayAppointments = useMemo(() => todayTasks.filter((t) => t.type === "appointment"), [todayTasks])
+  360 |   const needServiceClients = useMemo(() => /*...*/, [])
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+[00:20:30.548] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx:357:45
+Parsing ecmascript source code failed
+  355 |   const today = new Date()
+  356 |   today.setHours(0, 0, 0, 0)
+> 357 |   const overdueTasks = useMemo(() => /*...*/, [tasks, today])
+      |                                             ^
+  358 |   const todayTasks = useMemo(() => /*...*/, [tasks, today])
+  359 |   const todayAppointments = useMemo(() => todayTasks.filter((t) => t.type === "appointment"), [todayTasks])
+  360 |   const needServiceClients = useMemo(() => /*...*/, [])
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+[00:20:30.548] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx:357:45
+Parsing ecmascript source code failed
+  355 |   const today = new Date()
+  356 |   today.setHours(0, 0, 0, 0)
+> 357 |   const overdueTasks = useMemo(() => /*...*/, [tasks, today])
+      |                                             ^
+  358 |   const todayTasks = useMemo(() => /*...*/, [tasks, today])
+  359 |   const todayAppointments = useMemo(() => todayTasks.filter((t) => t.type === "appointment"), [todayTasks])
+  360 |   const needServiceClients = useMemo(() => /*...*/, [])
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+[00:20:30.548] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx:357:45
+Parsing ecmascript source code failed
+  355 |   const today = new Date()
+  356 |   today.setHours(0, 0, 0, 0)
+> 357 |   const overdueTasks = useMemo(() => /*...*/, [tasks, today])
+      |                                             ^
+  358 |   const todayTasks = useMemo(() => /*...*/, [tasks, today])
+  359 |   const todayAppointments = useMemo(() => todayTasks.filter((t) => t.type === "appointment"), [todayTasks])
+  360 |   const needServiceClients = useMemo(() => /*...*/, [])
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+[00:20:30.548] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx:357:45
+Parsing ecmascript source code failed
+  355 |   const today = new Date()
+  356 |   today.setHours(0, 0, 0, 0)
+> 357 |   const overdueTasks = useMemo(() => /*...*/, [tasks, today])
+      |                                             ^
+  358 |   const todayTasks = useMemo(() => /*...*/, [tasks, today])
+  359 |   const todayAppointments = useMemo(() => todayTasks.filter((t) => t.type === "appointment"), [todayTasks])
+  360 |   const needServiceClients = useMemo(() => /*...*/, [])
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+[00:22:15.604] Server  LOG      ✓ Compiled in 156ms
+[00:25:49.637] Server  WARN     ⚠ Fast Refresh had to perform a full reload when ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:25:49.661] Server  LOG      ✓ Compiled in 143ms
+[00:28:31.921] Server  LOG      ✓ Compiled in 71ms
+[00:28:32.550] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts:433:17
+Ecmascript file had an error
+  431 |
+  432 | // 计算距离上次服务过了几天
+> 433 | export function getDaysSinceLastContact(dateStr: string): number {
+      |                 ^^^^^^^^^^^^^^^^^^^^^^^
+  434 |   if (!dateStr) return 0
+  435 |   const last = new Date(dateStr)
+  436 |   const current = new Date()
+
+the name `getDaysSinceLastContact` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+[00:28:32.550] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts:442:17
+Ecmascript file had an error
+  440 |
+  441 | // 计算距离生日还有几天
+> 442 | export function getDaysUntilBirthday(birthdayStr: string): number {
+      |                 ^^^^^^^^^^^^^^^^^^^^
+  443 |   if (!birthdayStr) return 999
+  444 |   const today = new Date()
+  445 |   const birth = new Date(birthdayStr)
+
+the name `getDaysUntilBirthday` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+[00:28:32.550] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts:458:14
+Ecmascript file had an error
+  456 | // --- 3. 模拟数据 (Mock Data) ---
+  457 |
+> 458 | export const mockContacts: Contact[] = [
+      |              ^^^^^^^^^^^^
+  459 |   {
+  460 |     id: 'c1',
+  461 |     name: '李淑芬',
+
+the name `mockContacts` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+[00:28:32.550] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts:513:14
+Ecmascript file had an error
+  511 | ]
+  512 |
+> 513 | export const mockTasks: Task[] = [
+      |              ^^^^^^^^^
+  514 |   // 1. 焦点任务：下一位 (假设现在是下午，设置一个稍后的时间)
+  515 |   {
+  516 |     id: 't1',
+
+the name `mockTasks` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+[00:29:05.160] Server  LOG      ✓ Compiled in 52ms
+[00:29:06.552] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts:553:17
+Ecmascript file had an error
+  551 |
+  552 | // 辅助函数：计算已经多少天没服务（兼容旧字段）
+> 553 | export function getDaysSinceLastContact(lastContact?: string): number {
+      |                 ^^^^^^^^^^^^^^^^^^^^^^^
+  554 |   if (!lastContact) return 999
+  555 |   const last = new Date(lastContact)
+  556 |   const today = new Date()
+
+the name `getDaysSinceLastContact` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+[00:29:06.552] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts:539:17
+Ecmascript file had an error
+  537 |
+  538 | // 辅助函数：计算距离生日还有几天
+> 539 | export function getDaysUntilBirthday(birthday: string): number {
+      |                 ^^^^^^^^^^^^^^^^^^^^
+  540 |   const today = new Date()
+  541 |   const birth = new Date(birthday)
+  542 |   const thisYearBirthday = new Date(today.getFullYear(), birth.getMonth(), birth.getDate())
+
+the name `getDaysUntilBirthday` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+[00:29:06.552] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts:344:14
+Ecmascript file had an error
+  342 |
+  343 | // Mock 待办数据 - 服务行业场景
+> 344 | export const mockTasks: Task[] = [
+      |              ^^^^^^^^^
+  345 |   {
+  346 |     id: "1",
+  347 |     title: "给王总送按摩精油",
+
+the name `mockTasks` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+[00:29:06.552] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts:553:17
+Ecmascript file had an error
+  551 |
+  552 | // 辅助函数：计算已经多少天没服务（兼容旧字段）
+> 553 | export function getDaysSinceLastContact(lastContact?: string): number {
+      |                 ^^^^^^^^^^^^^^^^^^^^^^^
+  554 |   if (!lastContact) return 999
+  555 |   const last = new Date(lastContact)
+  556 |   const today = new Date()
+
+the name `getDaysSinceLastContact` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+[00:29:06.552] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts:539:17
+Ecmascript file had an error
+  537 |
+  538 | // 辅助函数：计算距离生日还有几天
+> 539 | export function getDaysUntilBirthday(birthday: string): number {
+      |                 ^^^^^^^^^^^^^^^^^^^^
+  540 |   const today = new Date()
+  541 |   const birth = new Date(birthday)
+  542 |   const thisYearBirthday = new Date(today.getFullYear(), birth.getMonth(), birth.getDate())
+
+the name `getDaysUntilBirthday` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+[00:29:06.552] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts:344:14
+Ecmascript file had an error
+  342 |
+  343 | // Mock 待办数据 - 服务行业场景
+> 344 | export const mockTasks: Task[] = [
+      |              ^^^^^^^^^
+  345 |   {
+  346 |     id: "1",
+  347 |     title: "给王总送按摩精油",
+
+the name `mockTasks` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+[00:29:06.552] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts:553:17
+Ecmascript file had an error
+  551 |
+  552 | // 辅助函数：计算已经多少天没服务（兼容旧字段）
+> 553 | export function getDaysSinceLastContact(lastContact?: string): number {
+      |                 ^^^^^^^^^^^^^^^^^^^^^^^
+  554 |   if (!lastContact) return 999
+  555 |   const last = new Date(lastContact)
+  556 |   const today = new Date()
+
+the name `getDaysSinceLastContact` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+[00:29:06.552] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts:539:17
+Ecmascript file had an error
+  537 |
+  538 | // 辅助函数：计算距离生日还有几天
+> 539 | export function getDaysUntilBirthday(birthday: string): number {
+      |                 ^^^^^^^^^^^^^^^^^^^^
+  540 |   const today = new Date()
+  541 |   const birth = new Date(birthday)
+  542 |   const thisYearBirthday = new Date(today.getFullYear(), birth.getMonth(), birth.getDate())
+
+the name `getDaysUntilBirthday` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+[00:29:06.552] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts:344:14
+Ecmascript file had an error
+  342 |
+  343 | // Mock 待办数据 - 服务行业场景
+> 344 | export const mockTasks: Task[] = [
+      |              ^^^^^^^^^
+  345 |   {
+  346 |     id: "1",
+  347 |     title: "给王总送按摩精油",
+
+the name `mockTasks` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/page.tsx [Server Component]
+[00:29:28.181] Server  LOG      ✓ Compiled in 69ms
+[00:29:29.553] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx:21:1
+Export mockRecords doesn't exist in target module
+  19 | import { BottomNav } from "@/components/bottom-nav"
+  20 | import { PageHeader } from "@/components/page-header"
+> 21 | import { mockTasks, mockContacts, mockRecords, type Task } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { cn } from "@/lib/utils"
+  23 | import { getLevelConfig } from "@/lib/level-config"
+  24 |
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-client] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Server Component]
+[00:29:29.554] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx:21:1
+Export mockRecords doesn't exist in target module
+  19 | import { BottomNav } from "@/components/bottom-nav"
+  20 | import { PageHeader } from "@/components/page-header"
+> 21 | import { mockTasks, mockContacts, mockRecords, type Task } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { cn } from "@/lib/utils"
+  23 | import { getLevelConfig } from "@/lib/level-config"
+  24 |
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-ssr] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Server Component]
+[00:29:29.554] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx:11:1
+Export mockRecords doesn't exist in target module
+   9 | import { TaskCard } from "@/components/task-card"
+  10 | import { QuickRecordModal } from "@/components/quick-record-modal"
+> 11 | import { mockContacts, mockRecords, mockTasks, getDaysSinceLastContact } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  12 | import { cn } from "@/lib/utils"
+  13 |
+  14 | export default function ContactDetailPage() {
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-client] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Server Component]
+[00:29:29.554] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx:11:1
+Export mockRecords doesn't exist in target module
+   9 | import { TaskCard } from "@/components/task-card"
+  10 | import { QuickRecordModal } from "@/components/quick-record-modal"
+> 11 | import { mockContacts, mockRecords, mockTasks, getDaysSinceLastContact } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  12 | import { cn } from "@/lib/utils"
+  13 |
+  14 | export default function ContactDetailPage() {
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-ssr] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Server Component]
+[00:29:29.554] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx:7:1
+Export mockRecords doesn't exist in target module
+   5 | import { BottomNav } from "@/components/bottom-nav"
+   6 | import { PageHeader } from "@/components/page-header"
+>  7 | import { mockContacts, mockTasks, mockRecords, getDaysSinceLastContact } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 |
+   9 | export default function ProfilePage() {
+  10 |   const router = useRouter()
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-client] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Server Component]
+[00:29:29.554] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx:7:1
+Export mockRecords doesn't exist in target module
+   5 | import { BottomNav } from "@/components/bottom-nav"
+   6 | import { PageHeader } from "@/components/page-header"
+>  7 | import { mockContacts, mockTasks, mockRecords, getDaysSinceLastContact } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 |
+   9 | export default function ProfilePage() {
+  10 |   const router = useRouter()
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-ssr] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Server Component]
+[00:29:29.554] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx:21:1
+Export mockRecords doesn't exist in target module
+  19 | import { BottomNav } from "@/components/bottom-nav"
+  20 | import { PageHeader } from "@/components/page-header"
+> 21 | import { mockTasks, mockContacts, mockRecords, type Task } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { cn } from "@/lib/utils"
+  23 | import { getLevelConfig } from "@/lib/level-config"
+  24 |
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-client] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Server Component]
+[00:29:29.554] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx:21:1
+Export mockRecords doesn't exist in target module
+  19 | import { BottomNav } from "@/components/bottom-nav"
+  20 | import { PageHeader } from "@/components/page-header"
+> 21 | import { mockTasks, mockContacts, mockRecords, type Task } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { cn } from "@/lib/utils"
+  23 | import { getLevelConfig } from "@/lib/level-config"
+  24 |
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-ssr] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Server Component]
+[00:29:29.554] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx:11:1
+Export mockRecords doesn't exist in target module
+   9 | import { TaskCard } from "@/components/task-card"
+  10 | import { QuickRecordModal } from "@/components/quick-record-modal"
+> 11 | import { mockContacts, mockRecords, mockTasks, getDaysSinceLastContact } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  12 | import { cn } from "@/lib/utils"
+  13 |
+  14 | export default function ContactDetailPage() {
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-client] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Server Component]
+[00:29:29.554] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx:11:1
+Export mockRecords doesn't exist in target module
+   9 | import { TaskCard } from "@/components/task-card"
+  10 | import { QuickRecordModal } from "@/components/quick-record-modal"
+> 11 | import { mockContacts, mockRecords, mockTasks, getDaysSinceLastContact } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  12 | import { cn } from "@/lib/utils"
+  13 |
+  14 | export default function ContactDetailPage() {
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-ssr] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Server Component]
+[00:29:29.554] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx:7:1
+Export mockRecords doesn't exist in target module
+   5 | import { BottomNav } from "@/components/bottom-nav"
+   6 | import { PageHeader } from "@/components/page-header"
+>  7 | import { mockContacts, mockTasks, mockRecords, getDaysSinceLastContact } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 |
+   9 | export default function ProfilePage() {
+  10 |   const router = useRouter()
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-client] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Server Component]
+[00:29:29.554] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx:7:1
+Export mockRecords doesn't exist in target module
+   5 | import { BottomNav } from "@/components/bottom-nav"
+   6 | import { PageHeader } from "@/components/page-header"
+>  7 | import { mockContacts, mockTasks, mockRecords, getDaysSinceLastContact } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 |
+   9 | export default function ProfilePage() {
+  10 |   const router = useRouter()
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-ssr] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Server Component]
+[00:29:29.554] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx:21:1
+Export mockRecords doesn't exist in target module
+  19 | import { BottomNav } from "@/components/bottom-nav"
+  20 | import { PageHeader } from "@/components/page-header"
+> 21 | import { mockTasks, mockContacts, mockRecords, type Task } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { cn } from "@/lib/utils"
+  23 | import { getLevelConfig } from "@/lib/level-config"
+  24 |
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-client] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Server Component]
+[00:29:29.554] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx:21:1
+Export mockRecords doesn't exist in target module
+  19 | import { BottomNav } from "@/components/bottom-nav"
+  20 | import { PageHeader } from "@/components/page-header"
+> 21 | import { mockTasks, mockContacts, mockRecords, type Task } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { cn } from "@/lib/utils"
+  23 | import { getLevelConfig } from "@/lib/level-config"
+  24 |
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-ssr] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Server Component]
+[00:29:29.554] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx:11:1
+Export mockRecords doesn't exist in target module
+   9 | import { TaskCard } from "@/components/task-card"
+  10 | import { QuickRecordModal } from "@/components/quick-record-modal"
+> 11 | import { mockContacts, mockRecords, mockTasks, getDaysSinceLastContact } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  12 | import { cn } from "@/lib/utils"
+  13 |
+  14 | export default function ContactDetailPage() {
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-client] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Server Component]
+[00:29:29.554] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx:11:1
+Export mockRecords doesn't exist in target module
+   9 | import { TaskCard } from "@/components/task-card"
+  10 | import { QuickRecordModal } from "@/components/quick-record-modal"
+> 11 | import { mockContacts, mockRecords, mockTasks, getDaysSinceLastContact } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  12 | import { cn } from "@/lib/utils"
+  13 |
+  14 | export default function ContactDetailPage() {
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-ssr] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Server Component]
+[00:29:29.554] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx:7:1
+Export mockRecords doesn't exist in target module
+   5 | import { BottomNav } from "@/components/bottom-nav"
+   6 | import { PageHeader } from "@/components/page-header"
+>  7 | import { mockContacts, mockTasks, mockRecords, getDaysSinceLastContact } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 |
+   9 | export default function ProfilePage() {
+  10 |   const router = useRouter()
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-client] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Server Component]
+[00:29:29.554] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx:7:1
+Export mockRecords doesn't exist in target module
+   5 | import { BottomNav } from "@/components/bottom-nav"
+   6 | import { PageHeader } from "@/components/page-header"
+>  7 | import { mockContacts, mockTasks, mockRecords, getDaysSinceLastContact } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 |
+   9 | export default function ProfilePage() {
+  10 |   const router = useRouter()
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-ssr] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Server Component]
+[00:29:29.554] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx:21:1
+Export mockRecords doesn't exist in target module
+  19 | import { BottomNav } from "@/components/bottom-nav"
+  20 | import { PageHeader } from "@/components/page-header"
+> 21 | import { mockTasks, mockContacts, mockRecords, type Task } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { cn } from "@/lib/utils"
+  23 | import { getLevelConfig } from "@/lib/level-config"
+  24 |
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-client] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Server Component]
+[00:29:29.554] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx:21:1
+Export mockRecords doesn't exist in target module
+  19 | import { BottomNav } from "@/components/bottom-nav"
+  20 | import { PageHeader } from "@/components/page-header"
+> 21 | import { mockTasks, mockContacts, mockRecords, type Task } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { cn } from "@/lib/utils"
+  23 | import { getLevelConfig } from "@/lib/level-config"
+  24 |
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-ssr] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Server Component]
+[00:29:29.554] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx:11:1
+Export mockRecords doesn't exist in target module
+   9 | import { TaskCard } from "@/components/task-card"
+  10 | import { QuickRecordModal } from "@/components/quick-record-modal"
+> 11 | import { mockContacts, mockRecords, mockTasks, getDaysSinceLastContact } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  12 | import { cn } from "@/lib/utils"
+  13 |
+  14 | export default function ContactDetailPage() {
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-client] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Server Component]
+[00:29:29.554] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx:11:1
+Export mockRecords doesn't exist in target module
+   9 | import { TaskCard } from "@/components/task-card"
+  10 | import { QuickRecordModal } from "@/components/quick-record-modal"
+> 11 | import { mockContacts, mockRecords, mockTasks, getDaysSinceLastContact } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  12 | import { cn } from "@/lib/utils"
+  13 |
+  14 | export default function ContactDetailPage() {
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-ssr] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Server Component]
+[00:29:29.554] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx:7:1
+Export mockRecords doesn't exist in target module
+   5 | import { BottomNav } from "@/components/bottom-nav"
+   6 | import { PageHeader } from "@/components/page-header"
+>  7 | import { mockContacts, mockTasks, mockRecords, getDaysSinceLastContact } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 |
+   9 | export default function ProfilePage() {
+  10 |   const router = useRouter()
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-client] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Server Component]
+[00:29:29.554] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx:7:1
+Export mockRecords doesn't exist in target module
+   5 | import { BottomNav } from "@/components/bottom-nav"
+   6 | import { PageHeader } from "@/components/page-header"
+>  7 | import { mockContacts, mockTasks, mockRecords, getDaysSinceLastContact } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 |
+   9 | export default function ProfilePage() {
+  10 |   const router = useRouter()
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-ssr] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Server Component]
+[00:29:32.941] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx:21:1
+Export mockRecords doesn't exist in target module
+  19 | import { BottomNav } from "@/components/bottom-nav"
+  20 | import { PageHeader } from "@/components/page-header"
+> 21 | import { mockTasks, mockContacts, mockRecords, type Task } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { cn } from "@/lib/utils"
+  23 | import { getLevelConfig } from "@/lib/level-config"
+  24 |
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-client] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Server Component]
+[00:29:32.941] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx:21:1
+Export mockRecords doesn't exist in target module
+  19 | import { BottomNav } from "@/components/bottom-nav"
+  20 | import { PageHeader } from "@/components/page-header"
+> 21 | import { mockTasks, mockContacts, mockRecords, type Task } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { cn } from "@/lib/utils"
+  23 | import { getLevelConfig } from "@/lib/level-config"
+  24 |
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-ssr] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Server Component]
+[00:29:32.941] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx:11:1
+Export mockRecords doesn't exist in target module
+   9 | import { TaskCard } from "@/components/task-card"
+  10 | import { QuickRecordModal } from "@/components/quick-record-modal"
+> 11 | import { mockContacts, mockRecords, mockTasks, getDaysSinceLastContact } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  12 | import { cn } from "@/lib/utils"
+  13 |
+  14 | export default function ContactDetailPage() {
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-client] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Server Component]
+[00:29:32.941] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx:11:1
+Export mockRecords doesn't exist in target module
+   9 | import { TaskCard } from "@/components/task-card"
+  10 | import { QuickRecordModal } from "@/components/quick-record-modal"
+> 11 | import { mockContacts, mockRecords, mockTasks, getDaysSinceLastContact } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  12 | import { cn } from "@/lib/utils"
+  13 |
+  14 | export default function ContactDetailPage() {
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-ssr] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Server Component]
+[00:29:32.941] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx:7:1
+Export mockRecords doesn't exist in target module
+   5 | import { BottomNav } from "@/components/bottom-nav"
+   6 | import { PageHeader } from "@/components/page-header"
+>  7 | import { mockContacts, mockTasks, mockRecords, getDaysSinceLastContact } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 |
+   9 | export default function ProfilePage() {
+  10 |   const router = useRouter()
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-client] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Server Component]
+[00:29:32.941] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx:7:1
+Export mockRecords doesn't exist in target module
+   5 | import { BottomNav } from "@/components/bottom-nav"
+   6 | import { PageHeader } from "@/components/page-header"
+>  7 | import { mockContacts, mockTasks, mockRecords, getDaysSinceLastContact } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 |
+   9 | export default function ProfilePage() {
+  10 |   const router = useRouter()
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-ssr] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Server Component]
+[00:29:33.648] Browser ERROR   uncaughtError: Error: ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx:21:1
+Export mockRecords doesn't exist in target module
+  19 | import { BottomNav } from "@/components/bottom-nav"
+  20 | import { PageHeader } from "@/components/page-header"
+> 21 | import { mockTasks, mockContacts, mockRecords, type Task } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { cn } from "@/lib/utils"
+  23 | import { getLevelConfig } from "@/lib/level-config"
+  24 |
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-client] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Server Component]
+
+
+[00:29:33.890] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx:21:1
+Export mockRecords doesn't exist in target module
+  19 | import { BottomNav } from "@/components/bottom-nav"
+  20 | import { PageHeader } from "@/components/page-header"
+> 21 | import { mockTasks, mockContacts, mockRecords, type Task } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { cn } from "@/lib/utils"
+  23 | import { getLevelConfig } from "@/lib/level-config"
+  24 |
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-client] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Server Component]
+[00:29:33.890] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx:21:1
+Export mockRecords doesn't exist in target module
+  19 | import { BottomNav } from "@/components/bottom-nav"
+  20 | import { PageHeader } from "@/components/page-header"
+> 21 | import { mockTasks, mockContacts, mockRecords, type Task } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { cn } from "@/lib/utils"
+  23 | import { getLevelConfig } from "@/lib/level-config"
+  24 |
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-ssr] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Server Component]
+[00:29:33.890] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx:11:1
+Export mockRecords doesn't exist in target module
+   9 | import { TaskCard } from "@/components/task-card"
+  10 | import { QuickRecordModal } from "@/components/quick-record-modal"
+> 11 | import { mockContacts, mockRecords, mockTasks, getDaysSinceLastContact } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  12 | import { cn } from "@/lib/utils"
+  13 |
+  14 | export default function ContactDetailPage() {
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-client] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Server Component]
+[00:29:33.890] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx:11:1
+Export mockRecords doesn't exist in target module
+   9 | import { TaskCard } from "@/components/task-card"
+  10 | import { QuickRecordModal } from "@/components/quick-record-modal"
+> 11 | import { mockContacts, mockRecords, mockTasks, getDaysSinceLastContact } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  12 | import { cn } from "@/lib/utils"
+  13 |
+  14 | export default function ContactDetailPage() {
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-ssr] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Server Component]
+[00:29:33.890] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx:7:1
+Export mockRecords doesn't exist in target module
+   5 | import { BottomNav } from "@/components/bottom-nav"
+   6 | import { PageHeader } from "@/components/page-header"
+>  7 | import { mockContacts, mockTasks, mockRecords, getDaysSinceLastContact } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 |
+   9 | export default function ProfilePage() {
+  10 |   const router = useRouter()
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-client] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Server Component]
+[00:29:33.890] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx:7:1
+Export mockRecords doesn't exist in target module
+   5 | import { BottomNav } from "@/components/bottom-nav"
+   6 | import { PageHeader } from "@/components/page-header"
+>  7 | import { mockContacts, mockTasks, mockRecords, getDaysSinceLastContact } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 |
+   9 | export default function ProfilePage() {
+  10 |   const router = useRouter()
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-ssr] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Server Component]
+[00:29:33.890] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx:21:1
+Export mockRecords doesn't exist in target module
+  19 | import { BottomNav } from "@/components/bottom-nav"
+  20 | import { PageHeader } from "@/components/page-header"
+> 21 | import { mockTasks, mockContacts, mockRecords, type Task } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { cn } from "@/lib/utils"
+  23 | import { getLevelConfig } from "@/lib/level-config"
+  24 |
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-client] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Server Component]
+[00:29:33.890] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx:21:1
+Export mockRecords doesn't exist in target module
+  19 | import { BottomNav } from "@/components/bottom-nav"
+  20 | import { PageHeader } from "@/components/page-header"
+> 21 | import { mockTasks, mockContacts, mockRecords, type Task } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  22 | import { cn } from "@/lib/utils"
+  23 | import { getLevelConfig } from "@/lib/level-config"
+  24 |
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-ssr] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/tasks/[id]/page.tsx [Server Component]
+[00:29:33.890] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx:11:1
+Export mockRecords doesn't exist in target module
+   9 | import { TaskCard } from "@/components/task-card"
+  10 | import { QuickRecordModal } from "@/components/quick-record-modal"
+> 11 | import { mockContacts, mockRecords, mockTasks, getDaysSinceLastContact } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  12 | import { cn } from "@/lib/utils"
+  13 |
+  14 | export default function ContactDetailPage() {
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-client] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Server Component]
+[00:29:33.890] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx:11:1
+Export mockRecords doesn't exist in target module
+   9 | import { TaskCard } from "@/components/task-card"
+  10 | import { QuickRecordModal } from "@/components/quick-record-modal"
+> 11 | import { mockContacts, mockRecords, mockTasks, getDaysSinceLastContact } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  12 | import { cn } from "@/lib/utils"
+  13 |
+  14 | export default function ContactDetailPage() {
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-ssr] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/contacts/[id]/page.tsx [Server Component]
+[00:29:33.890] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx:7:1
+Export mockRecords doesn't exist in target module
+   5 | import { BottomNav } from "@/components/bottom-nav"
+   6 | import { PageHeader } from "@/components/page-header"
+>  7 | import { mockContacts, mockTasks, mockRecords, getDaysSinceLastContact } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 |
+   9 | export default function ProfilePage() {
+  10 |   const router = useRouter()
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-client] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Server Component]
+[00:29:33.890] Browser ERROR   ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx:7:1
+Export mockRecords doesn't exist in target module
+   5 | import { BottomNav } from "@/components/bottom-nav"
+   6 | import { PageHeader } from "@/components/page-header"
+>  7 | import { mockContacts, mockTasks, mockRecords, getDaysSinceLastContact } from "@/lib/mock-data"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 |
+   9 | export default function ProfilePage() {
+  10 |   const router = useRouter()
+
+The export mockRecords was not found in module [project]/Desktop/app/k-mem/K-Mem/frontend/lib/mock-data.ts [app-ssr] (ecmascript).
+Did you mean to import mockContacts?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Client Component Browser]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Client Component SSR]
+    ./Desktop/app/k-mem/K-Mem/frontend/app/profile/page.tsx [Server Component]
+[00:29:48.810] Server  LOG      ✓ Compiled in 58ms
+[06:53:20.517] Server  LOG      ✓ Compiled in 134ms
